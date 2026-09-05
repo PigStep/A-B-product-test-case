@@ -1,0 +1,17 @@
+[project]
+name = "a-b-test-t-bank"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "VlaDDOS", email = "91902697+PigStep@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+a-b-test-t-bank = "a_b_test_t_bank:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
