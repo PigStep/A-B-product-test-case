@@ -7,7 +7,13 @@ authors = [
     { name = "VlaDDOS", email = "91902697+PigStep@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.5",
+    "seaborn>=0.13.2",
+]
 
 [project.scripts]
 a-b-test-t-bank = "a_b_test_t_bank:main"
